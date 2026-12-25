@@ -103,6 +103,7 @@
         state: present
         name:
           - apt-listchanges
+          - bind9-dnsutils
           - bmon
           - bpfcc-tools
           - bpftrace
@@ -111,6 +112,7 @@
           - chrony
           - duperemove
           - fd-find
+          - fdisk
           - htop
           - intel-microcode
           - iotop-c

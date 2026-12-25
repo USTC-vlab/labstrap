@@ -1,0 +1,9 @@
+---
+- name: Reboot
+  hosts: all
+  serial: 3
+
+  tasks:
+    - name: Reboot
+      ansible.builtin.reboot:
+        reboot_timeout: 600
