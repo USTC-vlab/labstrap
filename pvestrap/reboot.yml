@@ -4,6 +4,10 @@
   serial: 3
 
   tasks:
+    - name: Kill running containers
+      ansible.builtin.command:
+        vct killall
+      changed_when: true
     - name: Reboot
       ansible.builtin.reboot:
         reboot_timeout: 600
