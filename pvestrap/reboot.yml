@@ -8,6 +8,7 @@
       ansible.builtin.command:
         vct killall
       changed_when: true
+      failed_when: false  # pvg does not have this
     - name: Reboot
       ansible.builtin.reboot:
         reboot_timeout: 600
